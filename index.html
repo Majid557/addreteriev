@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR: Save form -->
+<div class="topbar">
+    <div class="topbar-inner">
+        <h2 class="app-title">RoomChat</h2>
+        <div class="save-form">
+            <input type="text" id="roomId"  placeholder="Room ID" />
+            <input type="text" id="userId"  placeholder="User ID" />
+            <input type="text" id="message" placeholder="Message" />
+            <button id="save_info" class="btn-save">Save</button>
+        </div>
+        <div class="device-box">
+            <span>Device:</span>
+            <span id="deviceTag" class="device-value">loading...</span>
+        </div>
+    </div>
+</div>
+
+<!-- MAIN AREA -->
+<div class="main">
+
+    <!-- RETRIEVE BAR -->
+    <div class="retrieve-bar">
+        <input type="text" id="retrieve_roomId" placeholder="Enter Room ID to see all messages..." />
+        <button id="retrieve_btn" class="btn-retrieve">Retrieve</button>
+    </div>
+
+    <!-- ROOM LABEL -->
+    <div class="room-label" id="room_label"></div>
+
+    <!-- ALL MESSAGES SHOW HERE -->
+    <div class="chat-messages" id="chat_messages">
+        <div class="empty-state">💬 Enter a Room ID above and click Retrieve</div>
+    </div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
